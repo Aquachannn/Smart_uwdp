@@ -1,0 +1,11 @@
+{
+  "name": "Sistem Absensi Widya Dharma",
+  "description": "Sistem Absensi Mahasiswa Berbasis QR Code untuk Universitas Widya Dharma Pontianak dengan Integrasi PHP & SQL Server 2012.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

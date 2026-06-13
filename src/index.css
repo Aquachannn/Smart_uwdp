@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-primary: #7e198a;
+  --color-brand-secondary: #a32cae;
+  --color-brand-light: #fef4ff;
+  --color-brand-dark: #3b0740;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f4f6f8;
+  color: #1f2937;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Custom styles matching the mockup cards and effects */
+.custom-shadow {
+  box-shadow: 0 4px 20px -2px rgba(126, 25, 138, 0.08), 0 2px 8px -1px rgba(0, 0, 0, 0.04);
+}
+
+.custom-shadow-lg {
+  box-shadow: 0 10px 30px -5px rgba(126, 25, 138, 0.12), 0 4px 12px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Custom print styling to assist client-side PDF export simulation */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
