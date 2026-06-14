@@ -1,5 +1,5 @@
-export const CAMPUS_LAT = -0.037314;
-export const CAMPUS_LNG = 109.331532;
+export const CAMPUS_LAT = -0.067049;
+export const CAMPUS_LNG = 109.310967;
 export const MAX_RADIUS_METERS = 100;
 
 export function getDistanceFromLatLonInKm(lat1: number, lon1: number, lat2: number, lon2: number) {
