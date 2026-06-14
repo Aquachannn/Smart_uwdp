@@ -132,27 +132,6 @@ export default function LoginView({ onLoginSuccess }: LoginViewProps) {
             </a>
           </div>
 
-          {/* Fast-login Helpers for Demo review */}
-          <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100/60 text-[11px] text-slate-500 space-y-1">
-            <p className="font-bold text-slate-600 uppercase text-[9px] tracking-wider mb-1.5">💡 Demo Fast Login (Password: pass123):</p>
-            <div className="flex flex-wrap gap-2">
-              <button 
-                type="button"
-                onClick={() => { setUsername('daniella'); setRole('dosen'); setPassword('pass123'); }}
-                className="bg-purple-100 text-brand-primary py-1 px-2.5 rounded-lg font-medium cursor-pointer text-[10px]"
-              >
-                Dosen: daniella
-              </button>
-              <button 
-                type="button"
-                onClick={() => { setUsername('24421799'); setRole('mahasiswa'); setPassword('pass123'); }}
-                className="bg-blue-100 text-blue-700 py-1 px-2.5 rounded-lg font-medium cursor-pointer text-[10px]"
-              >
-                Mhs: 24421799
-              </button>
-            </div>
-          </div>
-
         </form>
       </div>
 
